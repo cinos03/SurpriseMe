@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: Surprise Me
+## Notes: Auto-invite players who whisper configured trigger strings.
+## Author: Cinos
+## Version: 1.0.0
+## SavedVariables: SurpriseMeDB
+
+SurpriseMe.lua
